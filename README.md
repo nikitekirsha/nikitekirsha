@@ -5,6 +5,8 @@
 
 Hi! I build websites and web apps, mostly with React/Next, Vue/Nuxt and TypeScript.
 
+My portfolio looks like macOS: [nikitekirsha.com](https://nikitekirsha.com)
+
 Some things I made:
 
 - [nemesia](https://github.com/nikitekirsha/nemesia) - small typed components for HTML that comes from the server
